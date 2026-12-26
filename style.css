@@ -586,7 +586,7 @@ body:has(#contact:target) nav a[href="#contact"] {
   min-height: 0;
   padding: 16px 16px 18px;
   line-height: 1.15;
-  font-size: clamp(14px, 1.25vw, 17px);
+  font-size: clamp(15px, 1.25vw, 18px);
 }
 .code-line {
   margin: 0;
